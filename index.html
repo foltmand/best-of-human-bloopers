@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Best of Human Bloopers — Send us your finest fail</title>
+<meta name="description" content="The internet's blooper reel. Real people. Real mistakes. Real funny. Send us your clip — you keep the rights and get the credit.">
+<style>
+  :root{
+    --blue:#1B42FF;
+    --yellow:#FFD400;
+    --cream:#FFF8E4;
+    --red:#FF3B30;
+    --ink:#0D0D0D;
+    --display:"Avenir Next Condensed","Arial Narrow",Impact,"Arial Black",sans-serif;
+    --body:"Avenir Next","Helvetica Neue",Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background-color:var(--blue);color:var(--cream);font-family:var(--body);line-height:1.5;
+    background-image:radial-gradient(circle, rgba(255,248,228,.26) 1.6px, transparent 1.85px);
+    background-size:26px 26px}
+  a{color:inherit}
+  .wrap{width:min(1120px,calc(100% - 48px));margin:0 auto}
+  .stripe{height:16px;background:repeating-linear-gradient(-45deg,var(--yellow) 0 18px,var(--ink) 18px 36px)}
+  .stripe.small{height:10px}
+
+  /* header */
+  header.site{position:sticky;top:0;z-index:20;background:var(--ink);border-bottom:5px solid var(--yellow)}
+  .head-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .brand .tag{background:var(--red);color:var(--cream);font-family:var(--display);font-weight:900;font-style:italic;font-size:18px;letter-spacing:.12em;padding:4px 9px 2px;border-radius:4px;transform:rotate(-2deg)}
+  .brand .name{font-family:var(--display);font-weight:900;font-style:italic;font-size:28px;letter-spacing:.02em;color:var(--cream)}
+  nav.links{display:flex;align-items:center;gap:20px;font-size:15px;font-weight:600}
+  nav.links a{text-decoration:none}
+  nav.links a:hover{color:var(--yellow)}
+  .btn{display:inline-block;text-decoration:none;background:var(--yellow);color:var(--ink);font-family:var(--display);font-weight:900;font-style:italic;letter-spacing:.02em;font-size:22px;padding:10px 18px 8px;border:4px solid var(--ink);box-shadow:5px 5px 0 var(--red);border-radius:3px}
+  .btn:hover{transform:translate(2px,2px);box-shadow:3px 3px 0 var(--red)}
+  .btn.small{padding:7px 14px 5px;font-size:18px;box-shadow:3px 3px 0 var(--red)}
+  .btn.big{font-size:36px;padding:16px 26px 12px;box-shadow:7px 7px 0 var(--red)}
+  .btn.ghost{background:transparent;color:var(--cream);box-shadow:none;border-color:var(--cream);font-size:22px}
+  .btn.ghost:hover{background:var(--cream);color:var(--ink)}
+
+  /* hero */
+  .hero{position:relative;overflow:hidden;padding:60px 0 52px;border-bottom:6px solid var(--ink)}
+  .hero-in{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
+  .kicker{display:inline-block;font-size:13px;letter-spacing:.14em;font-weight:900;color:var(--ink);background:var(--yellow);padding:6px 12px;border:3px solid var(--ink);transform:rotate(-1.5deg)}
+  h1{font-family:var(--display);font-weight:900;font-style:italic;font-size:clamp(60px,8.6vw,126px);line-height:.86;letter-spacing:.005em;margin:22px 0 24px;color:var(--cream);text-shadow:6px 6px 0 var(--ink)}
+  h1 em{font-style:inherit;color:var(--yellow)}
+  .lede{font-size:21px;max-width:560px;color:#e3e7ff;margin:0 0 28px}
+  .lede strong{color:var(--cream)}
+  .cta-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+  .trust{list-style:none;display:flex;flex-wrap:wrap;gap:10px 22px;padding:0;margin:26px 0 0;font-size:14px;color:var(--cream)}
+  .trust li::before{content:"✓ ";color:var(--yellow);font-weight:900}
+
+  .hero-art{display:flex;justify-content:center}
+  .hero-art img{width:min(100%,390px);height:auto;display:block;border-radius:46px;border:10px solid var(--cream);
+    box-shadow:14px 14px 0 var(--ink),24px 24px 0 var(--red);transform:rotate(3deg);background:var(--blue)}
+
+  /* sections */
+  section{padding:72px 0}
+  .eyebrow{font-size:13px;letter-spacing:.16em;font-weight:900;color:var(--yellow);margin:0 0 10px}
+  h2{font-family:var(--display);font-weight:900;font-style:italic;font-size:clamp(40px,4.7vw,66px);line-height:.94;margin:0 0 14px;letter-spacing:.005em;color:var(--cream);text-shadow:3px 3px 0 var(--ink)}
+  .sub{color:#dfe3ff;max-width:620px;margin:0 0 32px;font-size:17px}
+
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+  .card{border:4px solid var(--ink);padding:24px 22px 22px;background:var(--cream);color:var(--ink);box-shadow:8px 8px 0 var(--ink);border-radius:6px}
+  .card:nth-child(1){transform:rotate(-.8deg)}
+  .card:nth-child(2){transform:rotate(.7deg)}
+  .card:nth-child(3){transform:rotate(-.5deg)}
+  .card .n{font-family:var(--display);font-weight:900;font-style:italic;font-size:64px;line-height:1;color:var(--yellow);-webkit-text-stroke:2px var(--ink);text-shadow:2px 2px 0 var(--ink)}
+  .card h3{font-family:var(--display);font-weight:900;font-style:italic;font-size:32px;letter-spacing:.01em;margin:10px 0 8px}
+  .card p{margin:0;color:#2a2a2a;font-size:16px}
+
+  /* paper section (good stuff / hard no) */
+  .paper{background-color:var(--cream);color:var(--ink);border-top:6px solid var(--ink);border-bottom:6px solid var(--ink);
+    background-image:radial-gradient(circle, rgba(27,66,255,.14) 1.5px, transparent 1.7px);background-size:24px 24px}
+  .paper .eyebrow{color:var(--blue)}
+  .paper h2{color:var(--ink);text-shadow:3px 3px 0 var(--yellow)}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+  .list{list-style:none;padding:0;margin:0}
+  .list li{padding:13px 0 13px 40px;position:relative;border-bottom:1px solid rgba(13,13,13,.25);font-size:17px}
+  .paper .list li{border-bottom-color:rgba(13,13,13,.22)}
+  .list.yes li::before{content:"✓";position:absolute;left:0;top:11px;width:26px;height:26px;border-radius:50%;background:var(--yellow);color:var(--ink);font-weight:900;text-align:center;line-height:26px;font-size:15px;border:2px solid var(--ink)}
+  .list.no li::before{content:"✕";position:absolute;left:0;top:12px;width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--red);font-weight:900;text-align:center;line-height:26px;font-size:14px}
+
+  /* FAQ */
+  details{border-top:2px solid rgba(255,248,228,.35);padding:18px 0}
+  details:last-of-type{border-bottom:2px solid rgba(255,248,228,.35)}
+  summary{cursor:pointer;font-weight:800;font-size:19px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";color:var(--yellow);font-family:var(--display);font-weight:900;font-size:28px;line-height:1}
+  details[open] summary::after{content:"–"}
+  details p{color:#dfe3ff;margin:12px 0 0;max-width:760px}
+
+  /* submit band */
+  .submit-band{background:var(--yellow);color:var(--ink);border-top:6px solid var(--ink);border-bottom:6px solid var(--ink);
+    background-image:radial-gradient(circle, rgba(13,13,13,.14) 1.5px, transparent 1.7px);background-size:24px 24px}
+  .submit-band .eyebrow{color:var(--ink)}
+  .submit-band h2{font-size:clamp(46px,6.2vw,88px);color:var(--ink);text-shadow:3px 3px 0 var(--cream)}
+  .submit-band p{font-size:20px;max-width:640px}
+  .submit-band .btn{background:var(--ink);color:var(--yellow);box-shadow:6px 6px 0 var(--red);border-color:var(--ink)}
+  .submit-note{font-size:14px;margin-top:18px;color:#3a3300}
+
+  footer{background:var(--ink);padding:34px 0 46px;color:#cfc9b8;font-size:14px}
+  .foot-in{display:flex;flex-wrap:wrap;gap:18px 32px;justify-content:space-between;align-items:center}
+  footer nav{display:flex;gap:20px;flex-wrap:wrap}
+  footer a{color:var(--cream)}
+  .fine{opacity:.7;font-size:13px;margin-top:14px}
+
+  @media (max-width:860px){
+    .hero-in{grid-template-columns:1fr}
+    .hero-art img{max-width:320px;margin:0 auto;border-radius:36px}
+    .cards,.two{grid-template-columns:1fr}
+    nav.links a:not(.btn){display:none}
+    .brand .name{font-size:20px}
+    section{padding:52px 0}
+  }
+</style>
+</head>
+<body id="top">
+
+<div class="stripe small" aria-hidden="true"></div>
+
+<header class="site">
+  <div class="wrap head-in">
+    <a class="brand" href="#top" aria-label="Best of Human Bloopers — home">
+      <span class="tag">BEST OF</span>
+      <span class="name">HUMAN BLOOPERS</span>
+    </a>
+    <nav class="links" aria-label="Main">
+      <a href="#how">How it works</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn small" href="https://docs.google.com/forms/d/e/1FAIpQLSc9n5bzTtNiilevXVWhShzIpsP-UzaKbgBiOGl5hM3DmXUbTg/viewform">Submit a clip</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-in">
+    <div>
+      <span class="kicker">THE INTERNET'S BLOOPER REEL</span>
+      <h1>SEND US YOUR FINEST <em>FAIL.</em></h1>
+      <p class="lede">Somebody tripped. You caught it on camera. Now it deserves an audience. <strong>Best of Human Bloopers</strong> is a weekly countdown of the funniest real-life oops — sent in by the people who lived them.</p>
+      <div class="cta-row">
+        <a class="btn big" href="https://docs.google.com/forms/d/e/1FAIpQLSc9n5bzTtNiilevXVWhShzIpsP-UzaKbgBiOGl5hM3DmXUbTg/viewform">SUBMIT YOUR CLIP →</a>
+        <a class="btn ghost" href="#how">How it works</a>
+      </div>
+      <ul class="trust">
+        <li>You keep the rights</li>
+        <li>Credit on screen</li>
+        <li>Always free</li>
+      </ul>
+    </div>
+    <div class="hero-art">
+      <img src="avatar.png" alt="Best of Human Bloopers — the OOPS! comic avatar" width="1024" height="1024">
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <p class="eyebrow">HOW IT WORKS</p>
+    <h2>THREE EASY STEPS.<br>ONE SPECTACULAR OOPS.</h2>
+    <p class="sub">No auditions. No agent. No dignity required.</p>
+    <div class="cards">
+      <div class="card">
+        <div class="n">01</div>
+        <h3>Send it in</h3>
+        <p>Paste a link or upload the clip. Under 60 seconds is perfect. Phone camera is more than fine.</p>
+      </div>
+      <div class="card">
+        <div class="n">02</div>
+        <h3>We watch it</h3>
+        <p>Every clip gets watched. If yours is a contender, we'll email you before it goes anywhere.</p>
+      </div>
+      <div class="card">
+        <div class="n">03</div>
+        <h3>You get the credit</h3>
+        <p>Your name or handle on screen and in the description. You keep the rights to your clip.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="paper">
+  <div class="wrap two">
+    <div>
+      <p class="eyebrow">WHAT MAKES THE CUT</p>
+      <h2>THE GOOD STUFF.</h2>
+      <ul class="list yes">
+        <li><strong>Real and unscripted.</strong> Filmed by you, not downloaded from somewhere.</li>
+        <li><strong>Funny in the first two seconds.</strong> We don't need a slow build.</li>
+        <li><strong>Short.</strong> Under 60 seconds. The oops is the whole story.</li>
+        <li><strong>Clear.</strong> We can see what happened and hear the sound.</li>
+        <li><strong>OK with it — or blurred out.</strong> Everyone recognisable has said yes, or we blur them. Anyone under 18 needs a parent or guardian's OK.</li>
+        <li><strong>A little chaos helps.</strong> Stumbles, spills, doors that weren't doors.</li>
+      </ul>
+    </div>
+    <div>
+      <p class="eyebrow">THE HARD NO</p>
+      <h2>NOT THE GOOD STUFF.</h2>
+      <ul class="list no">
+        <li>Serious injury or a medical emergency</li>
+        <li>Animal cruelty or animals in distress</li>
+        <li>Dangerous or illegal acts</li>
+        <li>Sexual content or someone in a state of undress</li>
+        <li>Bullying, harassment or private information</li>
+        <li>People filmed where they expected privacy</li>
+        <li>Someone else's music or footage you don't have permission to use</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <p class="eyebrow">QUESTIONS, ANSWERED</p>
+    <h2>THE FAQ.</h2>
+    <details open>
+      <summary>Do I keep my clip?</summary>
+      <p>Yes. You keep all rights to your clip. You give us permission to edit and feature it on our channels — you can ask us to take it down at any time. The full <a href="https://foltmand.github.io/best-of-human-bloopers/terms.html">Clip Submission Terms</a> spell it out.</p>
+    </details>
+    <details>
+      <summary>Does it cost anything?</summary>
+      <p>No. Submitting is free and we don't charge you anything. We also don't pay for clips unless we've agreed something in writing — this is a credit-and-exposure deal.</p>
+    </details>
+    <details>
+      <summary>Will my name be shown?</summary>
+      <p>Only the name or handle you give us, and only if you say we can. Your email address is never published.</p>
+    </details>
+    <details>
+      <summary>What happens if my clip is picked?</summary>
+      <p>We email you first. It may appear in a Short, in the weekly countdown, or both — always credited on screen and in the description.</p>
+    </details>
+    <details>
+      <summary>Can I take it down later?</summary>
+      <p>Yes. Email us and we'll remove it from our channels within a reasonable time (normally 14 days). We can't control copies other people have already saved or shared.</p>
+    </details>
+    <details>
+      <summary>I didn't film it — my mate did.</summary>
+      <p>Then your mate needs to send it in (or we need to hear from them directly). The person who filmed it is the one who gives permission.</p>
+    </details>
+    <details>
+      <summary>Can I send more than one?</summary>
+      <p>Absolutely. Send as many as you like — we watch every one.</p>
+    </details>
+  </div>
+</section>
+
+<section class="submit-band" id="submit">
+  <div class="wrap">
+    <p class="eyebrow">YOUR MOMENT AWAITS</p>
+    <h2>GOT A BLOOPER?<br>SEND IT IN.</h2>
+    <p>It takes about a minute. If it makes us laugh, it might make the next episode.</p>
+    <a class="btn big" href="https://docs.google.com/forms/d/e/1FAIpQLSc9n5bzTtNiilevXVWhShzIpsP-UzaKbgBiOGl5hM3DmXUbTg/viewform">SUBMIT YOUR CLIP →</a>
+    <p class="submit-note">By submitting you confirm you made the clip, that everyone recognisable in it is OK with being shown (or will be blurred out), that any under-18 has a parent or guardian's permission, and that you agree to the <a href="https://foltmand.github.io/best-of-human-bloopers/terms.html"><strong>Clip Submission Terms</strong></a>.</p>
+  </div>
+</section>
+
+<div class="stripe" aria-hidden="true"></div>
+
+<footer>
+  <div class="wrap foot-in">
+    <span><strong style="color:var(--yellow);font-family:var(--display);font-weight:900;font-style:italic;font-size:20px;letter-spacing:.02em">BEST OF HUMAN BLOOPERS</strong> &nbsp; Real people. Real mistakes. Real funny.</span>
+    <nav aria-label="Footer">
+      <a href="#how">How it works</a>
+      <a href="#faq">FAQ</a>
+      <a href="https://foltmand.github.io/best-of-human-bloopers/terms.html">Submission terms</a>
+      <a href="mailto:dss831994@gmail.com">Contact</a>
+    </nav>
+  </div>
+  <div class="wrap fine">© 2026 Best of Human Bloopers. Clip submissions are used under the Clip Submission Terms. Do not attempt anything you see in our videos.</div>
+</footer>
+
+</body>
+</html>
